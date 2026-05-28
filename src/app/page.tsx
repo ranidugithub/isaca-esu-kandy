@@ -57,7 +57,7 @@ export default function Home() {
           <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
             <div>
               <p className="mb-4 text-sm tracking-[0.35em] text-cyan-400">
-                ESU KANDY CAMPUS
+                ESU KANDY
               </p>
 
               <h2 className="text-4xl font-black md:text-6xl">
